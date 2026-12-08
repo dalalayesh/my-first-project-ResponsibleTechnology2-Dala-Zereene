@@ -1,0 +1,251 @@
+/* ==========================================================================
+   DMZ — Responsive Breakpoints
+   Large Desktop, Tablet, Mobile Optimization
+   ========================================================================== */
+
+@media (max-width: 1240px) {
+  :root {
+    --container-pad: 28px;
+  }
+
+  .product-grid-6 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .category-layout {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .category-grid {
+    gap: 12px;
+  }
+
+  .complete-look-grid {
+    grid-template-columns: 280px 1fr;
+  }
+}
+
+@media (max-width: 1024px) {
+  .nav-center {
+    display: none;
+  }
+
+  .mobile-menu-toggle {
+    display: inline-flex;
+  }
+
+  .announcement-spacer {
+    display: none;
+  }
+
+  .hero-script-badge {
+    display: none;
+  }
+
+  .promo-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .promo-banner {
+    height: 310px;
+  }
+
+  .complete-look-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .look-hero-card {
+    max-height: 440px;
+  }
+
+  .look-items-row {
+    overflow-x: auto;
+    padding-bottom: 8px;
+  }
+
+  .look-item-card {
+    min-width: 160px;
+  }
+
+  .reviews-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .social-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .shop-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .pdp-layout {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .cart-page-grid,
+  .checkout-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .summary-card {
+    position: static;
+  }
+
+  .product-grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  :root {
+    --container-pad: 18px;
+    --nav-height: 72px;
+  }
+
+  .announcement-cta {
+    display: none;
+  }
+
+  .brand-logo-img {
+    height: 64px;
+  }
+
+  .brand-logo-img--footer {
+    height: 96px;
+  }
+
+  .nav-actions {
+    gap: 10px;
+  }
+
+  .hero-section {
+    height: auto;
+    min-height: 500px;
+    padding-block: 56px 64px;
+  }
+
+  .hero-media img {
+    object-position: 70% center;
+  }
+
+  .hero-media::after {
+    background: linear-gradient(
+      180deg,
+      rgba(16, 21, 27, 0.58) 0%,
+      rgba(16, 21, 27, 0.85) 55%,
+      rgba(16, 21, 27, 0.94) 100%
+    );
+  }
+
+  .hero-next-btn {
+    display: none;
+  }
+
+  .hero-dots {
+    right: 50%;
+    transform: translateX(50%);
+    bottom: 18px;
+  }
+
+  .hero-benefits {
+    gap: 14px;
+  }
+
+  /* Horizontal Category Scroll on Mobile */
+  .category-grid {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 16px;
+    padding-bottom: 10px;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .category-grid::-webkit-scrollbar {
+    height: 4px;
+  }
+
+  .category-grid::-webkit-scrollbar-thumb {
+    background: var(--border-medium);
+    border-radius: 9999px;
+  }
+
+  .category-card {
+    flex: 0 0 92px;
+    scroll-snap-align: start;
+  }
+
+  .promo-banner {
+    height: 270px;
+    padding: 26px 24px;
+    justify-content: flex-start;
+  }
+
+  .promo-banner::after {
+    background: linear-gradient(90deg, rgba(16, 21, 27, 0.85) 0%, rgba(16, 21, 27, 0.4) 100%);
+  }
+
+  .product-grid-6 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .product-grid-3 {
+    grid-template-columns: 1fr;
+  }
+
+  /* Always show quick actions subtly on touch devices */
+  .product-quick-actions {
+    opacity: 1;
+    transform: translateY(0);
+    position: static;
+    margin-top: 8px;
+    border-top: 1px solid var(--border-light);
+    padding-top: 6px;
+  }
+
+  .social-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .quickview-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .search-results-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pdp-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .pdp-thumbs {
+    flex-direction: row;
+    order: 2;
+  }
+
+  .pdp-thumb {
+    width: 68px;
+  }
+
+  .form-grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
