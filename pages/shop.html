@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/dmz-favicon.svg">
+  <link rel="apple-touch-icon" href="../assets/icons/dmz-favicon.svg">
+  <title>Shop Collection | DMZ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/animations.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-base="..">
+  <div id="dmz-header-mount"></div>
+
+  <main id="main-content">
+    <section class="page-hero-banner">
+      <div class="container">
+        <div class="breadcrumbs"><a href="../index.html">Home</a> / <span>Shop</span></div>
+        <h1 class="section-title" id="shop-page-title">Autumn Collection 2026</h1>
+      </div>
+    </section>
+
+    <div class="container shop-layout">
+      <aside class="filter-sidebar" aria-label="Product Filters">
+        <div class="filter-group">
+          <div class="filter-group-title">Keyword Filter</div>
+          <input type="search" id="shop-inline-search" placeholder="Filter by piece..." style="width:100%;height:40px;padding-inline:12px;border:1px solid var(--border-medium);font-size:13px;">
+        </div>
+
+        <div class="filter-group">
+          <div class="filter-group-title">Category</div>
+          <div class="filter-options">
+            <label class="filter-checkbox-label"><input type="checkbox" data-filter-cat value="outerwear"> Outerwear</label>
+            <label class="filter-checkbox-label"><input type="checkbox" data-filter-cat value="knitwear"> Knitwear</label>
+            <label class="filter-checkbox-label"><input type="checkbox" data-filter-cat value="tops"> Tops</label>
+            <label class="filter-checkbox-label"><input type="checkbox" data-filter-cat value="bottoms"> Bottoms</label>
+            <label class="filter-checkbox-label"><input type="checkbox" data-filter-cat value="dresses"> Dresses</label>
+            <label class="filter-checkbox-label"><input type="checkbox" data-filter-cat value="bags"> Bags</label>
+            <label class="filter-checkbox-label"><input type="checkbox" data-filter-cat value="footwear"> Footwear</label>
+            <label class="filter-checkbox-label"><input type="checkbox" data-filter-cat value="accessories"> Accessories</label>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <div class="filter-group-title">Price Range</div>
+          <input type="range" id="filter-price-range" min="25" max="250" step="5" value="250" style="width:100%;accent-color:var(--accent-orange);">
+          <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--text-secondary);margin-top:6px;">
+            <span>$25</span>
+            <strong id="filter-price-value" style="color:var(--text-primary);">Up to $250</strong>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <div class="filter-group-title">Size</div>
+          <div class="size-chip-grid">
+            <button type="button" class="size-chip" data-filter-size="XS">XS</button>
+            <button type="button" class="size-chip" data-filter-size="S">S</button>
+            <button type="button" class="size-chip" data-filter-size="M">M</button>
+            <button type="button" class="size-chip" data-filter-size="L">L</button>
+            <button type="button" class="size-chip" data-filter-size="XL">XL</button>
+            <button type="button" class="size-chip" data-filter-size="One Size">One Size</button>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <div class="filter-group-title">Color Palette</div>
+          <div class="size-chip-grid">
+            <button type="button" class="size-chip" data-filter-color="Orange">Orange</button>
+            <button type="button" class="size-chip" data-filter-color="Black">Black</button>
+            <button type="button" class="size-chip" data-filter-color="Camel">Camel</button>
+            <button type="button" class="size-chip" data-filter-color="Cream">Cream</button>
+            <button type="button" class="size-chip" data-filter-color="Rust">Rust</button>
+          </div>
+        </div>
+
+        <button type="button" class="btn btn-outline-dark btn-sm" id="shop-clear-filters">Clear All Filters</button>
+      </aside>
+
+      <section aria-label="Catalog Results">
+        <div class="shop-toolbar">
+          <span id="shop-results-count" style="font-size:13px;color:var(--text-secondary);">Showing collection</span>
+          <div style="display:flex;align-items:center;gap:10px;">
+            <label for="shop-sort-select" style="font-size:12px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;">Sort By</label>
+            <select id="shop-sort-select" class="shop-sort-select">
+              <option value="featured">Featured</option>
+              <option value="popular">Popularity</option>
+              <option value="newest">Newest</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+            </select>
+          </div>
+        </div>
+        <div class="product-grid-4" id="shop-products-grid"></div>
+      </section>
+    </div>
+  </main>
+
+  <div id="dmz-footer-mount"></div>
+
+  <script src="../js/products.js"></script>
+  <script src="../js/cart.js"></script>
+  <script src="../js/wishlist.js"></script>
+  <script src="../js/search.js"></script>
+  <script src="../js/filters.js"></script>
+  <script src="../js/animations.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>
