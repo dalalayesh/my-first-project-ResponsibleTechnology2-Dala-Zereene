@@ -467,7 +467,7 @@ ul, ol {
   font-weight: 700;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: var(--accent-orange);
+  color: var(--text-accent-accessible);
   margin-bottom: 14px;
 }
 
@@ -769,7 +769,44 @@ ul, ol {
   border-color: var(--accent-orange);
   transform: translateY(-50%) scale(1.06);
 }
+.hero-controls {
+  position: absolute;
+  right: 28px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
 
+.hero-controls .hero-next-btn {
+  position: static;
+  transform: none;
+}
+
+.hero-controls .hero-next-btn:hover {
+  transform: scale(1.06);
+}
+
+.hero-control-btn {
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  background: rgba(16, 21, 27, 0.65);
+  color: #FFFFFF;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: background-color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.hero-control-btn:hover {
+  background-color: var(--accent-orange);
+  border-color: var(--accent-orange);
+}
 .hero-dots {
   position: absolute;
   right: 40px;
@@ -1643,7 +1680,7 @@ ul, ol {
 }
 
 .pdp-stock.is-low {
-  color: var(--accent-orange);
+  color: var(--text-accent-accessible);
 }
 
 .pdp-option-label {
