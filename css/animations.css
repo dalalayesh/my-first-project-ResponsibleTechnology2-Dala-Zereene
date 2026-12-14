@@ -1,0 +1,161 @@
+/* ==========================================================================
+   DMZ — Animations, Scroll Reveals & Micro-interactions
+   ========================================================================== */
+
+@keyframes announcementSlide {
+  0%, 40% {
+    transform: translateX(0);
+  }
+  50%, 90% {
+    transform: translateX(-6%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+@keyframes skeletonShimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+@keyframes toastIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes heartPop {
+  0% {
+    transform: scale(1);
+  }
+  45% {
+    transform: scale(1.32);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes badgePulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.25);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.animate-heart-pop {
+  animation: heartPop 0.35s var(--ease-luxury);
+}
+
+.animate-badge-pulse {
+  animation: badgePulse 0.35s var(--ease-luxury);
+}
+
+/* Hero Staggered Entrance */
+.hero-slide.is-active .hero-eyebrow {
+  animation: fadeSlideUp 0.7s var(--ease-luxury) 0.08s both;
+}
+
+.hero-slide.is-active .hero-title {
+  animation: fadeSlideUp 0.75s var(--ease-luxury) 0.18s both;
+}
+
+.hero-slide.is-active .hero-subtitle {
+  animation: fadeSlideUp 0.75s var(--ease-luxury) 0.28s both;
+}
+
+.hero-slide.is-active .hero-cta-wrap {
+  animation: fadeSlideUp 0.75s var(--ease-luxury) 0.38s both;
+}
+
+.hero-slide.is-active .hero-benefits {
+  animation: fadeSlideUp 0.75s var(--ease-luxury) 0.48s both;
+}
+
+.hero-slide.is-active .hero-script-badge {
+  animation: fadeInSoft 0.9s var(--ease-luxury) 0.45s both;
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInSoft {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Scroll-triggered Reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.65s var(--ease-luxury), transform 0.65s var(--ease-luxury);
+}
+
+.reveal.is-revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-stagger > * {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.55s var(--ease-luxury), transform 0.55s var(--ease-luxury);
+}
+
+.reveal-stagger.is-revealed > * {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-stagger.is-revealed > *:nth-child(1) { transition-delay: 0.04s; }
+.reveal-stagger.is-revealed > *:nth-child(2) { transition-delay: 0.09s; }
+.reveal-stagger.is-revealed > *:nth-child(3) { transition-delay: 0.14s; }
+.reveal-stagger.is-revealed > *:nth-child(4) { transition-delay: 0.19s; }
+.reveal-stagger.is-revealed > *:nth-child(5) { transition-delay: 0.24s; }
+.reveal-stagger.is-revealed > *:nth-child(6) { transition-delay: 0.29s; }
+.reveal-stagger.is-revealed > *:nth-child(7) { transition-delay: 0.34s; }
+.reveal-stagger.is-revealed > *:nth-child(8) { transition-delay: 0.39s; }
+
+/* Respect Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .reveal,
+  .reveal-stagger > * {
+    opacity: 1;
+    transform: none;
+  }
+}
