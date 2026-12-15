@@ -1,5 +1,10 @@
 # DMZ — Luxury Autumn Fashion E-Commerce
+# my-first-project-ResponsibleTechnology2-Dala-Zereene
+it is an assignment for the postgraduate student , form university of Hertfordshire . it is online Clothing store
+it is an assignment for the postgraduate student , form university of Hertfordshire . it is online shopping store
+Hii all let’s start coding Here and build the project
 
+Testing how this works. This works fine
 A responsive, multi-page editorial women's fashion e-commerce application built exclusively with **HTML5**, **CSS3**, and **Vanilla JavaScript (ES6+)** with zero frontend frameworks.
 
 ## Features
@@ -42,7 +47,6 @@ DMZ/
     ├── images/
     └── products/
 ```
-
 ## Quick Start
 
 1. Open the folder in **VS Code** and launch **Live Server** on `index.html`, or run any static server:

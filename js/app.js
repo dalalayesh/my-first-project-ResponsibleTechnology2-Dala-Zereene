@@ -56,12 +56,12 @@ window.DMZ_UI = (() => {
             <div class="announcement-ticker">
               <div class="announcement-track">
                 <span class="announcement-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
                   FREE SHIPPING ON ORDERS OVER $75
                 </span>
-                <span class="announcement-sep">|</span>
+                <span class="announcement-sep" aria-hidden="true">|</span>
                 <span class="announcement-item">EASY 30-DAY RETURNS</span>
-                <span class="announcement-sep">|</span>
+                <span class="announcement-sep" aria-hidden="true">|</span>
                 <span class="announcement-item">NEW AUTUMN COLLECTION LIVE NOW</span>
               </div>
             </div>
@@ -73,7 +73,7 @@ window.DMZ_UI = (() => {
           <div class="container nav-container">
             <div class="nav-left">
               <button type="button" class="mobile-menu-toggle" id="open-mobile-menu" aria-label="Open navigation menu">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
               </button>
               <a href="${pageUrl('index.html')}" class="brand-logo" aria-label="DMZ Home"><img src="${assetUrl('assets/icons/dmz-logo.svg')}" alt="DMZ Fashion Style" class="brand-logo-img"></a>
             </div>
@@ -168,17 +168,17 @@ window.DMZ_UI = (() => {
 
             <div class="nav-actions">
               <button type="button" class="nav-icon-btn" id="open-search-btn" aria-label="Search collection">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
               </button>
               <button type="button" class="nav-icon-btn" id="open-account-btn" aria-label="Account">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
               </button>
               <button type="button" class="nav-icon-btn" id="open-wishlist-btn" aria-label="Wishlist">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
                 <span class="nav-badge nav-badge-wishlist is-empty" data-wishlist-count>0</span>
               </button>
               <button type="button" class="nav-icon-btn" id="open-cart-btn" aria-label="Shopping Bag">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
                 <span class="nav-badge is-empty" data-cart-count>0</span>
               </button>
             </div>
@@ -263,11 +263,11 @@ window.DMZ_UI = (() => {
         <div class="search-overlay" id="search-overlay" aria-hidden="true" role="dialog" aria-label="Search DMZ">
           <div class="container search-overlay-inner">
             <form id="search-overlay-form" class="search-bar-wrap">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
               <input type="search" id="search-overlay-input" class="search-bar-input" placeholder="Search sweaters, trench coats, berets, boots..." autocomplete="off">
               <button type="button" id="search-clear-btn" class="btn btn-outline-dark btn-sm" style="display:none;padding:6px 12px;">Clear</button>
               <button type="button" class="icon-close-btn" data-close-overlays aria-label="Close search">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
               </button>
             </form>
             <div id="search-results-container"></div>
@@ -279,7 +279,7 @@ window.DMZ_UI = (() => {
           <div class="drawer-header">
             <h3 class="drawer-title">Shopping Bag</h3>
             <button type="button" class="icon-close-btn" data-close-overlays aria-label="Close bag">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
             </button>
           </div>
           <div class="shipping-progress-box" id="cart-shipping-progress"></div>
@@ -292,7 +292,7 @@ window.DMZ_UI = (() => {
           <div class="drawer-header">
             <h3 class="drawer-title">Your Wishlist</h3>
             <button type="button" class="icon-close-btn" data-close-overlays aria-label="Close wishlist">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
             </button>
           </div>
           <div class="drawer-body" id="wishlist-drawer-body"></div>
@@ -304,11 +304,11 @@ window.DMZ_UI = (() => {
           <div class="drawer-header">
             <a href="${pageUrl('index.html')}" class="drawer-brand-logo" aria-label="DMZ Home"><img src="${assetUrl('assets/icons/dmz-logo.svg')}" alt="DMZ Fashion Style"></a>
             <button type="button" class="icon-close-btn" data-close-overlays aria-label="Close menu">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
             </button>
           </div>
           <div class="drawer-body">
-            <nav class="mobile-nav-links">
+            <nav class="mobile-nav-links" aria-label="Mobile Menu Links">
               <a href="${pageUrl('pages/shop.html?badge=NEW')}">New In <span>→</span></a>
               <a href="${pageUrl('pages/shop.html')}">Women <span>→</span></a>
               <a href="${pageUrl('pages/shop.html?category=outerwear')}">Outerwear <span>→</span></a>
@@ -328,7 +328,7 @@ window.DMZ_UI = (() => {
         <div class="modal" id="quickview-modal" aria-hidden="true" role="dialog" aria-label="Product Quick View">
           <div class="modal-dialog">
             <button type="button" class="icon-close-btn modal-close-abs" data-close-overlays aria-label="Close quick view">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
             </button>
             <div id="quickview-content"></div>
           </div>
@@ -338,7 +338,7 @@ window.DMZ_UI = (() => {
         <div class="modal" id="account-modal" aria-hidden="true" role="dialog" aria-label="Member Account">
           <div class="modal-dialog modal-dialog--sm">
             <button type="button" class="icon-close-btn modal-close-abs" data-close-overlays aria-label="Close account modal">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
             </button>
             <span class="section-eyebrow">DMZ CLUB</span>
             <h3 style="font-family:var(--font-serif);font-size:1.6rem;margin-bottom:8px;">Welcome Back</h3>
@@ -359,7 +359,7 @@ window.DMZ_UI = (() => {
         </div>
 
         <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"></polyline></svg>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><polyline points="18 15 12 9 6 15"></polyline></svg>
         </button>
       `;
       document.body.appendChild(overlays);
@@ -372,14 +372,18 @@ window.DMZ_UI = (() => {
 
     document.getElementById('open-mobile-menu')?.addEventListener('click', () => {
       closeAllOverlays('mobile-drawer');
-      document.getElementById('mobile-drawer')?.classList.add('is-open');
+      const mobileDrawer = document.getElementById('mobile-drawer');
+      mobileDrawer?.classList.add('is-open');
+      mobileDrawer?.setAttribute('aria-hidden', 'false');
       document.getElementById('global-backdrop')?.classList.add('is-open');
       document.body.classList.add('no-scroll');
     });
 
     document.getElementById('open-account-btn')?.addEventListener('click', () => {
       closeAllOverlays('account-modal');
-      document.getElementById('account-modal')?.classList.add('is-open');
+      const accountModal = document.getElementById('account-modal');
+      accountModal?.classList.add('is-open');
+      accountModal?.setAttribute('aria-hidden', 'false');
       document.getElementById('global-backdrop')?.classList.add('is-open');
       document.body.classList.add('no-scroll');
     });
@@ -417,7 +421,7 @@ window.DMZ_UI = (() => {
         <div class="product-media">
           ${badge ? `<span class="product-badge ${badgeClass}">${badge}</span>` : ''}
           <button type="button" class="card-wishlist-btn ${isWishlisted ? 'is-wishlisted' : ''}" data-wishlist-toggle="${product.id}" aria-label="Save ${product.name} to wishlist" aria-pressed="${isWishlisted}">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
           </button>
           <a href="${pageUrl(`pages/product.html?id=${product.id}`)}" class="product-img-link">
             <img class="product-img-primary" src="${primaryImg}" alt="${product.name}" loading="lazy" onerror="this.src='${FALLBACK_SVG}'">
@@ -573,22 +577,22 @@ window.DMZ_UI = (() => {
           <div class="container">
             <div class="hero-content">
               <div class="hero-eyebrow">${slide.eyebrow}</div>
-              <h1 class="hero-title">${slide.titleLine1}<br>${slide.titleLine2}</h1>
+              <h2 class="hero-title">${slide.titleLine1}<br>${slide.titleLine2}</h2>
               <p class="hero-subtitle">${slide.subtitle}</p>
               <div class="hero-cta-wrap">
                 <a href="${pageUrl(slide.ctaHref)}" class="btn btn-primary">${slide.ctaText} &nbsp;→</a>
               </div>
               <div class="hero-benefits">
                 <div class="hero-benefit-item">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
                   <span>Free Shipping<br>Over $75</span>
                 </div>
                 <div class="hero-benefit-item">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="1 4 1 10 7 10"></polyline><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path></svg>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><polyline points="1 4 1 10 7 10"></polyline><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path></svg>
                   <span>Easy Returns<br>Within 30 Days</span>
                 </div>
                 <div class="hero-benefit-item">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><polyline points="9 12 11 14 15 10"></polyline></svg>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><polyline points="9 12 11 14 15 10"></polyline></svg>
                   <span>Premium Quality<br>Built to Last</span>
                 </div>
               </div>
@@ -611,18 +615,53 @@ window.DMZ_UI = (() => {
     }
 
     let heroIdx = 0;
+    const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let isPaused = prefersReducedMotion;
+    let heroInterval = null;
+    const autoplayBtn = document.getElementById('hero-autoplay-toggle');
+
+    function syncAutoplayButton() {
+      if (!autoplayBtn) return;
+      autoplayBtn.setAttribute('aria-pressed', String(isPaused));
+      autoplayBtn.setAttribute('aria-label', isPaused ? 'Play hero slideshow' : 'Pause hero slideshow');
+      autoplayBtn.textContent = isPaused ? 'Play' : 'Pause';
+    }
+
+    function stopAutoplay() {
+      if (heroInterval) {
+        clearInterval(heroInterval);
+        heroInterval = null;
+      }
+    }
+
+    function startAutoplay() {
+      stopAutoplay();
+      if (!isPaused) {
+        heroInterval = setInterval(() => setHeroSlide(heroIdx + 1), 6500);
+      }
+    }
+
     function setHeroSlide(nextIdx) {
       heroIdx = (nextIdx + HERO_SLIDES.length) % HERO_SLIDES.length;
       document.querySelectorAll('[data-hero-slide]').forEach((s, i) => s.classList.toggle('is-active', i === heroIdx));
       document.querySelectorAll('[data-hero-dot]').forEach((d, i) => d.classList.toggle('is-active', i === heroIdx));
     }
 
+    autoplayBtn?.addEventListener('click', () => {
+      isPaused = !isPaused;
+      syncAutoplayButton();
+      if (isPaused) stopAutoplay();
+      else startAutoplay();
+    });
+
     document.getElementById('hero-next-btn')?.addEventListener('click', () => setHeroSlide(heroIdx + 1));
     dotsWrap?.addEventListener('click', (e) => {
       const dot = e.target.closest('[data-hero-dot]');
       if (dot) setHeroSlide(parseInt(dot.dataset.heroDot, 10));
     });
-    setInterval(() => setHeroSlide(heroIdx + 1), 6500);
+
+    syncAutoplayButton();
+    startAutoplay();
 
     // 2. Categories
     const catGrid = document.getElementById('category-grid-mount');
@@ -643,7 +682,6 @@ window.DMZ_UI = (() => {
     const favGrid = document.getElementById('favourites-grid-mount');
     let favFilter = 'BESTSELLERS';
     let favOffset = 0;
-
     function renderFavourites() {
       if (!favGrid) return;
       let list = PRODUCTS.filter((p) => p.section === 'favourites');
@@ -657,16 +695,18 @@ window.DMZ_UI = (() => {
       favGrid.innerHTML = rotated.map((p) => renderProductCard(p)).join('');
       window.DMZ_WISHLIST.syncHeartButtons();
     }
-
     document.querySelectorAll('[data-fav-tab]').forEach((btn) => {
       btn.addEventListener('click', () => {
         favFilter = btn.dataset.favTab;
         favOffset = 0;
-        document.querySelectorAll('[data-fav-tab]').forEach((b) => b.classList.toggle('is-active', b === btn));
+        document.querySelectorAll('[data-fav-tab]').forEach((b) => {
+          const active = b === btn;
+          b.classList.toggle('is-active', active);
+          b.setAttribute('aria-selected', String(active));
+        });
         renderFavourites();
       });
     });
-
     document.getElementById('fav-prev-btn')?.addEventListener('click', () => {
       favOffset = (favOffset - 1 + 6) % 6;
       renderFavourites();
@@ -680,7 +720,6 @@ window.DMZ_UI = (() => {
     // 4. Fresh Pieces for Brighter Days (with category filter)
     const freshGrid = document.getElementById('fresh-grid-mount');
     let freshCat = 'all';
-
     function renderFresh() {
       if (!freshGrid) return;
       const base = PRODUCTS.filter((p) => p.section === 'fresh');
@@ -688,11 +727,14 @@ window.DMZ_UI = (() => {
       freshGrid.innerHTML = list.map((p) => renderProductCard(p, { lifestyle: true })).join('');
       window.DMZ_WISHLIST.syncHeartButtons();
     }
-
     document.querySelectorAll('[data-fresh-filter]').forEach((btn) => {
       btn.addEventListener('click', () => {
         freshCat = btn.dataset.freshFilter;
-        document.querySelectorAll('[data-fresh-filter]').forEach((b) => b.classList.toggle('is-active', b === btn));
+        document.querySelectorAll('[data-fresh-filter]').forEach((b) => {
+          const active = b === btn;
+          b.classList.toggle('is-active', active);
+          b.setAttribute('aria-selected', String(active));
+        });
         renderFresh();
       });
     });
@@ -703,7 +745,6 @@ window.DMZ_UI = (() => {
     if (lookMount) {
       const lookProducts = COMPLETE_LOOK.productIds.map(getProductById).filter(Boolean);
       const bundleTotal = lookProducts.reduce((sum, p) => sum + effectivePrice(p), 0);
-
       lookMount.innerHTML = `
         <div class="look-hero-card">
           <img src="${assetUrl(COMPLETE_LOOK.modelImage)}" alt="${COMPLETE_LOOK.caption}" onerror="this.src='${FALLBACK_SVG}'">
@@ -735,7 +776,6 @@ window.DMZ_UI = (() => {
           </div>
         </div>
       `;
-
       document.getElementById('shop-the-look-btn')?.addEventListener('click', () => {
         lookProducts.forEach((p, idx) => {
           window.DMZ_CART.addItem(p.id, {
@@ -755,7 +795,6 @@ window.DMZ_UI = (() => {
       const trending = [...PRODUCTS].sort((a, b) => b.popularity - a.popularity).slice(0, 4);
       trendingMount.innerHTML = trending.map((p) => renderProductCard(p)).join('');
     }
-
     const recentSection = document.getElementById('recently-viewed-section');
     const recentMount = document.getElementById('recently-viewed-mount');
     if (recentSection && recentMount) {
@@ -811,13 +850,11 @@ window.DMZ_UI = (() => {
         const emailInput = document.getElementById('newsletter-email');
         const feedback = document.getElementById('newsletter-feedback');
         const val = emailInput.value.trim();
-
         if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)) {
           feedback.className = 'newsletter-feedback is-error';
           feedback.textContent = 'Please enter a valid email address.';
           return;
         }
-
         feedback.className = 'newsletter-feedback is-success';
         feedback.textContent = 'Welcome to DMZ. Use code AUTUMN15 for 15% off your first seasonal order.';
         emailInput.value = '';
@@ -831,18 +868,14 @@ window.DMZ_UI = (() => {
   function initProductPage() {
     const mount = document.getElementById('pdp-mount');
     if (!mount) return;
-
     const params = new URLSearchParams(window.location.search);
     const id = params.get('id') || 'rib-knit-sweater';
     const product = window.DMZ_DATA.getProductById(id) || window.DMZ_DATA.PRODUCTS[0];
     recordRecentlyViewed(product.id);
-
     const { PRODUCTS, assetUrl, pageUrl, formatPrice, effectivePrice, FALLBACK_SVG } = window.DMZ_DATA;
-
     let selectedColor = '';
     let selectedSize = '';
     let qty = 1;
-
     mount.innerHTML = `
       <div class="breadcrumbs" style="grid-column:1 / -1;">
         <a href="${pageUrl('index.html')}">Home</a> /
@@ -881,7 +914,6 @@ window.DMZ_UI = (() => {
           ${product.stock <= 10 ? `Only ${product.stock} left in stock` : `In Stock (${product.stock} available)`}
         </div>
         <p style="font-size:14.5px;color:var(--text-secondary);line-height:1.65;">${product.description}</p>
-
         <div>
           <div class="pdp-option-label"><span>Select Color: <strong id="pdp-color-label">Choose a color</strong></span></div>
           <div class="color-swatches">
@@ -893,14 +925,12 @@ window.DMZ_UI = (() => {
               .join('')}
           </div>
         </div>
-
         <div>
           <div class="pdp-option-label"><span>Select Size: <strong id="pdp-size-label">Choose a size</strong></span></div>
           <div class="size-chip-grid">
             ${product.sizes.map((s) => `<button type="button" class="size-chip" data-pdp-size="${s}">${s}</button>`).join('')}
           </div>
         </div>
-
         <div style="display:flex;align-items:center;gap:16px;">
           <span style="font-size:11.5px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;">Quantity</span>
           <div class="qty-stepper">
@@ -909,14 +939,11 @@ window.DMZ_UI = (() => {
             <button type="button" id="pdp-qty-inc">+</button>
           </div>
         </div>
-
         <p class="pdp-error-msg" id="pdp-error-msg"></p>
-
         <div class="pdp-actions-row">
           <button type="button" class="btn btn-primary" style="flex:1;" id="pdp-add-cart">Add to Shopping Bag</button>
           <button type="button" class="btn btn-outline-dark" data-wishlist-toggle="${product.id}" aria-label="Save to wishlist">♡ Wishlist</button>
         </div>
-
         <div style="border-top:1px solid var(--border-light);padding-top:18px;font-size:13px;color:var(--text-secondary);display:flex;flex-direction:column;gap:8px;">
           <div>✓ Complimentary shipping on orders over $75</div>
           <div>✓ Easy 30-day returns & exchanges</div>
@@ -924,14 +951,12 @@ window.DMZ_UI = (() => {
       </div>
     `;
 
-    // Related Products
     const relatedMount = document.getElementById('pdp-related-mount');
     if (relatedMount) {
       const related = PRODUCTS.filter((p) => p.id !== product.id).slice(0, 4);
       relatedMount.innerHTML = related.map((p) => renderProductCard(p)).join('');
     }
 
-    // Bind PDP interactions
     mount.querySelectorAll('[data-pdp-thumb]').forEach((btn) => {
       btn.addEventListener('click', () => {
         document.getElementById('pdp-main-img').src = btn.dataset.pdpThumb;
@@ -965,6 +990,7 @@ window.DMZ_UI = (() => {
       qty = Math.max(1, qty - 1);
       document.getElementById('pdp-qty-val').textContent = qty;
     });
+
     document.getElementById('pdp-qty-inc')?.addEventListener('click', () => {
       qty = Math.min(product.stock, qty + 1);
       document.getElementById('pdp-qty-val').textContent = qty;
@@ -982,7 +1008,6 @@ window.DMZ_UI = (() => {
     window.DMZ_WISHLIST.syncHeartButtons();
   }
 
-  // Global Product Card Delegated Interactions
   document.addEventListener('click', (e) => {
     const swatch = e.target.closest('[data-card-swatch]');
     if (swatch) {
@@ -993,13 +1018,11 @@ window.DMZ_UI = (() => {
       swatch.classList.add('is-active');
       return;
     }
-
     const qv = e.target.closest('[data-quickview]');
     if (qv) {
       openQuickView(qv.dataset.quickview);
       return;
     }
-
     const qa = e.target.closest('[data-quick-add]');
     if (qa) {
       window.DMZ_CART.addItem(qa.dataset.quickAdd);
@@ -1011,7 +1034,6 @@ window.DMZ_UI = (() => {
     window.DMZ_CART.updateBadges(false);
     window.DMZ_WISHLIST.updateBadges();
     window.DMZ_SEARCH.init();
-
     initHomepage();
     initProductPage();
     if (window.DMZ_FILTERS) window.DMZ_FILTERS.init();
