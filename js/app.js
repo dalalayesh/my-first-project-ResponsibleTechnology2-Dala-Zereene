@@ -238,8 +238,8 @@ window.DMZ_UI = (() => {
             <div class="footer-bottom">
               <div>© 2026 DMZ Fashion Atelier. All rights reserved.</div>
               <div class="footer-legal">
-                <a href="${pageUrl('pages/about.html#privacy')}">Privacy Policy</a>
-                <a href="${pageUrl('pages/about.html#terms')}">Terms & Conditions</a>
+                <a href="${pageUrl('pages/privacy.html')}">Privacy Policy</a>
+                <a href="${pageUrl('pages/terms.html')}">Terms & Conditions</a>
               </div>
               <div class="payment-icons" aria-label="Accepted payment methods">
                 <span class="payment-pill">VISA</span>
