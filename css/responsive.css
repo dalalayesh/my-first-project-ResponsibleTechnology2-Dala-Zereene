@@ -224,6 +224,24 @@
     gap: 28px;
   }
 
+  .policy-document-card {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 28px;
+  }
+
+  .policy-document-icon {
+    width: 88px;
+  }
+
+  .policy-document-actions {
+    flex-direction: column;
+  }
+
+  .policy-document-actions .btn {
+    width: 100%;
+  }
+
   .quickview-grid {
     grid-template-columns: 1fr;
   }

@@ -1486,6 +1486,70 @@ ul, ol {
   border-bottom: 1px solid var(--border-light);
 }
 
+.policy-intro {
+  max-width: 680px;
+  margin-top: 12px;
+  color: var(--text-secondary);
+  line-height: 1.75;
+}
+
+.policy-document-wrap {
+  max-width: 760px;
+}
+
+.policy-document-card {
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr);
+  gap: 32px;
+  align-items: center;
+  padding: 42px;
+  border: 1px solid var(--border-light);
+  background: var(--bg-warm);
+  box-shadow: var(--shadow-sm);
+}
+
+.policy-document-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1;
+  color: var(--accent-orange);
+  background: var(--bg-white);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-sm);
+}
+
+.policy-document-icon svg {
+  width: 52px;
+  height: 52px;
+}
+
+.policy-document-details h2 {
+  margin: 8px 0 6px;
+  font-family: var(--font-serif);
+  font-size: clamp(1.55rem, 4vw, 2.2rem);
+  font-weight: 600;
+}
+
+.policy-document-details p {
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+
+.policy-document-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.policy-document-note {
+  margin-top: 18px;
+  color: var(--text-secondary);
+  font-size: 12px;
+  text-align: center;
+}
+
 .breadcrumbs {
   display: flex;
   align-items: center;
