@@ -22,6 +22,7 @@ window.DMZ_CHECKOUT = (() => {
     if (!root) return;
 
     let currentStep = 0; // index 0..6
+    const savedLocation = window.DMZ_LOCATION?.getSelection();
     const formState = {
       firstName: '',
       lastName: '',
@@ -29,9 +30,9 @@ window.DMZ_CHECKOUT = (() => {
       phone: '',
       address: '',
       apartment: '',
-      city: '',
+      city: savedLocation?.city || '',
       postalCode: '',
-      country: 'United States',
+      country: savedLocation?.country || 'United States',
       deliveryMethod: 'standard',
       paymentMethod: 'card',
       cardName: '',
@@ -130,8 +131,18 @@ window.DMZ_CHECKOUT = (() => {
           </form>
         `;
       } else if (currentStep === 2) {
+        const currentLocation = formState.city ? { country: formState.country, city: formState.city } : null;
+        const locationLabel = currentLocation && window.DMZ_LOCATION
+          ? window.DMZ_LOCATION.format(currentLocation)
+          : 'No saved location';
+        const countryOptions = window.DMZ_LOCATION?.getCountries() || ['United States', 'United Kingdom', 'Canada', 'France', 'Germany', 'Australia'];
         stepBody = `
           <h2 style="font-family:var(--font-serif);font-size:1.65rem;margin-bottom:16px;">Step 3: Shipping Address</h2>
+          <div class="checkout-location-summary">
+            <div><span class="section-eyebrow">DELIVERING TO</span><strong id="checkout-location-label">${locationLabel}</strong></div>
+            <button type="button" class="btn btn-outline-dark btn-sm" data-change-location>Change location</button>
+          </div>
+          <p class="field-error checkout-location-error" id="checkout-location-error" role="status" aria-live="polite" aria-atomic="true"></p>
           <form id="checkout-step-form" novalidate>
             <div class="form-field">
               <label for="co-address">Street Address *</label>
@@ -145,7 +156,7 @@ window.DMZ_CHECKOUT = (() => {
             <div class="form-grid-2">
               <div class="form-field">
                 <label for="co-city">City *</label>
-                <input id="co-city" name="city" required value="${formState.city}" placeholder="New York">
+                <input id="co-city" name="city" required value="${formState.city}" placeholder="City">
                 <span class="field-error" data-err="city"></span>
               </div>
               <div class="form-field">
@@ -157,7 +168,7 @@ window.DMZ_CHECKOUT = (() => {
             <div class="form-field">
               <label for="co-country">Country / Region *</label>
               <select id="co-country" name="country">
-                ${['United States', 'United Kingdom', 'Canada', 'France', 'Germany', 'Australia']
+                ${countryOptions
                   .map((c) => `<option value="${c}" ${formState.country === c ? 'selected' : ''}>${c}</option>`)
                   .join('')}
               </select>
@@ -313,6 +324,9 @@ window.DMZ_CHECKOUT = (() => {
     }
 
     function bindStepEvents() {
+      const locationButton = root.querySelector('[data-change-location]');
+      if (locationButton) locationButton.addEventListener('click', () => window.DMZ_LOCATION?.open());
+
       const nextBtn = root.querySelector('[data-checkout-next]');
       if (nextBtn) {
         nextBtn.addEventListener('click', () => {
@@ -350,6 +364,13 @@ window.DMZ_CHECKOUT = (() => {
           form.querySelectorAll('.field-error').forEach((el) => (el.textContent = ''));
           form.querySelectorAll('input, select').forEach((el) => el.classList.remove('is-invalid'));
 
+          if (currentStep === 2 && !window.DMZ_LOCATION?.getSelection()) {
+            const locationError = document.getElementById('checkout-location-error');
+            if (locationError) locationError.textContent = 'Choose your delivery location before continuing.';
+            window.DMZ_LOCATION?.open();
+            return;
+          }
+
           form.querySelectorAll('[required]').forEach((input) => {
             const val = input.value.trim();
             const errEl = form.querySelector(`[data-err="${input.name}"]`);
@@ -382,6 +403,20 @@ window.DMZ_CHECKOUT = (() => {
         });
       }
     }
+
+    document.addEventListener('dmz:location-changed', (event) => {
+      const location = event.detail;
+      formState.country = location.country;
+      formState.city = location.city;
+      const countryField = document.getElementById('co-country');
+      const cityField = document.getElementById('co-city');
+      if (countryField) countryField.value = location.country;
+      if (cityField) cityField.value = location.city;
+      const summary = document.getElementById('checkout-location-label');
+      if (summary && window.DMZ_LOCATION) summary.textContent = window.DMZ_LOCATION.format(location);
+      const locationError = document.getElementById('checkout-location-error');
+      if (locationError) locationError.textContent = '';
+    });
 
     render();
   }

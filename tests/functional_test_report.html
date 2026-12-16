@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Functional test report for all DMZ storefront pages and shopping flows.">
+  <title>Functional Test Report</title>
+  <style>
+    :root { color-scheme: light; --ink: #282623; --muted: #716b65; --accent: #9a4f30; --line: #e4ddd6; --paper: #fff; --wash: #f7f3ef; --pass: #17613b; --pass-bg: #e8f4ec; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--wash); color: var(--ink); font: 16px/1.6 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    main { width: min(100% - 32px, 1000px); margin: 36px auto; padding: clamp(22px, 5vw, 52px); background: var(--paper); border: 1px solid var(--line); box-shadow: 0 14px 40px rgb(52 38 27 / 8%); }
+    .eyebrow { color: var(--accent); font-size: .78rem; font-weight: 750; letter-spacing: .16em; text-transform: uppercase; }
+    h1, h2 { font-family: Georgia, "Times New Roman", serif; line-height: 1.2; }
+    h1 { margin: 8px 0; font-size: clamp(2rem, 5vw, 3.2rem); }
+    h2 { margin: 32px 0 12px; padding-bottom: 8px; border-bottom: 1px solid var(--line); font-size: 1.55rem; }
+    p { margin: 8px 0 14px; }
+    .subtitle { color: var(--muted); }
+    .result { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 24px 0; padding: 18px 20px; border: 1px solid #c9e2d1; border-radius: 10px; background: var(--pass-bg); color: var(--pass); }
+    .result strong { font-size: 1.12rem; letter-spacing: .04em; }
+    .summary { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 20px 0; }
+    .metric { padding: 16px; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+    .metric b { display: block; font-size: 1.5rem; }
+    .metric span { color: var(--muted); font-size: .9rem; }
+    .meta { display: grid; grid-template-columns: 170px 1fr; gap: 6px 16px; margin: 20px 0; }
+    .meta dt { color: var(--muted); font-weight: 650; }
+    .meta dd { margin: 0; overflow-wrap: anywhere; }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: .94rem; }
+    th, td { padding: 12px; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+    th { background: var(--wash); }
+    .pass { color: var(--pass); font-weight: 750; }
+    .note { padding: 14px 16px; border-left: 4px solid var(--accent); background: var(--wash); }
+    code { padding: .12em .35em; border-radius: 4px; background: #f0ece8; font: .9em ui-monospace, SFMono-Regular, Menlo, monospace; }
+    pre { overflow-x: auto; padding: 16px; border-radius: 8px; background: #242321; color: #fff; font-size: .9rem; }
+    ul { padding-left: 22px; }
+    a { color: var(--accent); }
+    footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+    @media (max-width: 650px) { main { width: 100%; margin: 0; border: 0; } .summary { grid-template-columns: repeat(2, minmax(0, 1fr)); } .meta { grid-template-columns: 1fr; gap: 0; } .meta dd { margin-bottom: 10px; } th, td { min-width: 130px; } }
+    @media print { body { background: #fff; } main { width: 100%; margin: 0; padding: 0; border: 0; box-shadow: none; } a { color: inherit; text-decoration: none; } pre { white-space: pre-wrap; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="eyebrow">DMZ · Responsible Technology 2</span>
+      <h1>Functional Test Report</h1>
+      <p class="subtitle">Browser functional verification of every DMZ application page, accessible delivery-location selection, and core shopping journeys.</p>
+      <dl class="meta">
+        <dt>Execution date</dt><dd>16 December 2026</dd>
+        <dt>Build under test</dt><dd>Current <code>marybranch</code> working tree, including local shopping-data privacy controls</dd>
+        <dt>Test runner</dt><dd>Standalone Python functional script: <code>tests/test_code.py</code></dd>
+        <dt>Environment</dt><dd>macOS · Python 3.13.2 · Playwright Python 1.66.0 · headless Chromium</dd>
+        <dt>Test server</dt><dd>Temporary loopback HTTP server; isolated browser context per scenario</dd>
+      </dl>
+    </header>
+
+    <div class="result" role="status"><strong>OVERALL RESULT: PASS</strong><span>All six functional test cases passed, including a smoke check of all nine site pages and delivery-location persistence.</span></div>
+
+    <section aria-label="Test summary" class="summary">
+      <div class="metric"><b>6</b><span>Passed</span></div>
+      <div class="metric"><b>0</b><span>Failed</span></div>
+      <div class="metric"><b>0</b><span>Skipped</span></div>
+      <div class="metric"><b>6</b><span>Total cases</span></div>
+    </section>
+
+    <section>
+      <h2>Case results</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">ID</th><th scope="col">Scenario</th><th scope="col">Result</th><th scope="col">Observed outcome</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">TC-01</th><td>Privacy summary, cancel and selective clear</td><td class="pass">PASS</td><td>Correct counts displayed; cancel preserved saved state; confirmation removed only the five DMZ shopping keys, including delivery location; unrelated browser storage remained.</td></tr>
+            <tr><th scope="row">TC-02</th><td>Product variants, cart, promotions and shipping</td><td class="pass">PASS</td><td>Missing variants blocked add; valid selection persisted; quantity reached 2; <code>DMZ10</code> produced an $81 total and free shipping; invalid code did not replace the valid promotion or change the total.</td></tr>
+            <tr><th scope="row">TC-03</th><td>Wishlist save and move to cart</td><td class="pass">PASS</td><td>Saved product incremented the wishlist count; Move to Bag removed it from the wishlist and added it to the cart.</td></tr>
+            <tr><th scope="row">TC-04</th><td>Checkout validation and demo confirmation</td><td class="pass">PASS</td><td>Empty required fields blocked progress; valid fields completed the flow; demo-only payment disclosure appeared; confirmation reference matched its expected pattern; cart and promo state cleared.</td></tr>
+            <tr><th scope="row">TC-05</th><td>All nine application pages</td><td class="pass">PASS</td><td>Home, about, cart, checkout, privacy, product detail, shop, terms and wishlist returned HTTP 200, showed their expected heading and main landmark, and had no failed local requests, uncaught JavaScript errors, or visible blocking location overlay.</td></tr>
+            <tr><th scope="row">TC-06</th><td>Accessible location selection and checkout persistence</td><td class="pass">PASS</td><td>The first-visit hero image loaded visibly without a blocking overlay; the header selector opened on request. Dialog name/state and field descriptions were present; focus entered and stayed in the dialog, Escape closed it and restored focus. Checkout announced when a location was required, prefilled UAE/Dubai, and updated to Saudi Arabia/Riyadh. TC-01 verified privacy controls clear the saved location.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>Pages covered</h2>
+      <ul>
+        <li><code>index.html</code> — home / DMZ Autumn Collection</li>
+        <li><code>pages/about.html</code> — The House of DMZ</li>
+        <li><code>pages/cart.html</code> — Your Shopping Bag</li>
+        <li><code>pages/checkout.html</code> — Boutique Checkout</li>
+        <li><code>pages/privacy.html</code> — Privacy Policy and local-data controls</li>
+        <li><code>pages/product.html?id=rib-knit-sweater</code> — product detail</li>
+        <li><code>pages/shop.html</code> — Autumn Collection 2026</li>
+        <li><code>pages/terms.html</code> — Terms &amp; Conditions</li>
+        <li><code>pages/wishlist.html</code> — Saved Autumn Edit</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Defect found and resolved</h2>
+      <p>The promotion-feedback element was captured before applying a code. Applying a code rerenders the cart and replaces that element, so the feedback was lost. The cart handler now looks up the message element after rerendering. The valid-code feedback check passes.</p>
+    </section>
+
+    <section>
+      <h2>Scope and limitations</h2>
+      <ul>
+        <li>The all-page check is a smoke test for route availability, expected headings, the main landmark, local resource responses, and uncaught page errors; it does not verify every control on each page.</li>
+        <li>The functional suite is limited to the documented journeys and current prototype; it is not complete regression coverage.</li>
+        <li>Location is a manually selected browser preference; the selector opens on request so it does not obscure page content. The prototype does not use GPS, regional currency/pricing, or live delivery availability.</li>
+        <li>Automated checks cover dialog semantics and keyboard focus behavior, but do not replace manual screen-reader testing or a full WCAG audit.</li>
+        <li>Tests use one Chromium version and a desktop browser context. Other browsers, mobile devices, assistive technologies, and real users were not tested.</li>
+        <li>The local server and browser storage simulate frontend use. No real payment, backend, fulfillment, account, or persisted order system is exercised.</li>
+        <li>A passing result does not establish WCAG conformance, privacy-law compliance, or production security.</li>
+      </ul>
+      <p class="note"><strong>Interpretation:</strong> results apply only to the tested browser flows and current prototype implementation.</p>
+    </section>
+
+    <section>
+      <h2>Reproduce the run</h2>
+      <p>From the repository root, create a virtual environment, install the pinned Playwright dependency, install Chromium, then execute the functional test script:</p>
+      <pre><code>python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements-test.txt
+python -m playwright install chromium
+python tests/test_code.py</code></pre>
+      <p>See the <a href="test_plan.md">test plan</a>, <a href="test_case.md">test cases</a>, and <a href="test_code.py">test code</a>.</p>
+    </section>
+
+    <footer>Generated for the DMZ project report. Test evidence is limited to the cases and environment listed above.</footer>
+  </main>
+</body>
+</html>

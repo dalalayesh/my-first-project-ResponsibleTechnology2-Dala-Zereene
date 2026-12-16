@@ -372,8 +372,9 @@ window.DMZ_CART = (() => {
       promoForm.addEventListener('submit', (e) => {
         e.preventDefault();
         const input = document.getElementById('cart-promo-input');
-        const msgEl = document.getElementById('cart-promo-msg');
         const res = applyPromo(input.value);
+        // Applying a code redraws the cart page, so query the live message node afterward.
+        const msgEl = document.getElementById('cart-promo-msg');
         if (msgEl) {
           msgEl.textContent = res.message;
           msgEl.style.color = res.ok ? '#1B5E20' : '#C62828';
