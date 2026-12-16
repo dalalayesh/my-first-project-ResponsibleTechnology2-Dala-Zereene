@@ -39,9 +39,9 @@ DMZ is proposed as a mobile-first fashion e-commerce application for the GCC. It
 | Personalisation | Include recently viewed and relevant recommendation sections | Rediscovery and personal relevance can improve product exploration |
 | Trust and post-purchase support | Provide reviews, transparent policy summaries, order status and support | Trust should continue after payment, not only on the product page |
 
-**Architecture reference:** The proposed technical architecture, data model, localisation structure and accessibility architecture are documented separately in `DMZ_PROPOSED_ARCHITECTURE.md`.
+**Architecture reference:** The proposed technical architecture, data model, localisation structure and accessibility architecture are documented in [dmz_architecture.md](dmz_architecture.md). This is a proposed architecture; its future services and integrations are not evidence that they exist in the current frontend.
 
-**Wireframes and prototype reference:** The proposed screens, interaction flows and responsive prototypes are documented separately in `DMZ_WIREFRAMES_AND_PROTOTYPE.md` using Figma as the selected design and prototyping tool.
+**Product-design reference:** The available product design document is [dmz_product_design.pdf](dmz_product_design.pdf). The repository does not contain the previously referenced `DMZ_WIREFRAMES_AND_PROTOTYPE.md` or a Figma prototype, so this report does not claim either as a delivered artifact.
 
 ### 2.3 Accessibility requirements
 

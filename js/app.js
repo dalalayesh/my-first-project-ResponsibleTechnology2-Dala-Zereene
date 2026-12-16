@@ -27,7 +27,7 @@ window.DMZ_UI = (() => {
   }
 
   function closeAllOverlays(exceptId = null) {
-    const ids = ['cart-drawer', 'wishlist-drawer', 'mobile-drawer', 'search-overlay', 'quickview-modal', 'account-modal', 'info-modal'];
+    const ids = ['cart-drawer', 'wishlist-drawer', 'mobile-drawer', 'search-overlay', 'quickview-modal', 'account-modal', 'info-modal', 'location-modal'];
     ids.forEach((id) => {
       if (id === exceptId) return;
       const el = document.getElementById(id);
@@ -52,7 +52,10 @@ window.DMZ_UI = (() => {
         <a href="#main-content" class="skip-link">Skip to main content</a>
         <div class="announcement-bar" role="region" aria-label="Promotions">
           <div class="announcement-inner">
-            <div class="announcement-spacer" aria-hidden="true"></div>
+            <button type="button" class="location-trigger" id="open-location-btn" aria-label="Choose delivery location" aria-haspopup="dialog" aria-controls="location-modal">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>
+              <span id="selected-location-label">Choose location</span>
+            </button>
             <div class="announcement-ticker">
               <div class="announcement-track">
                 <span class="announcement-item">
@@ -299,6 +302,31 @@ window.DMZ_UI = (() => {
           <div class="drawer-footer" id="wishlist-drawer-footer"></div>
         </aside>
 
+        <!-- Delivery Location Selector -->
+        <div class="modal location-modal" id="location-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="location-modal-title">
+          <div class="modal-dialog modal-dialog--sm location-dialog">
+            <button type="button" class="icon-close-btn modal-close-abs" data-close-location aria-label="Close location selector">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            </button>
+            <span class="section-eyebrow">DELIVERY LOCATION</span>
+            <h2 id="location-modal-title">Where should we deliver?</h2>
+            <p class="location-dialog-copy" id="location-dialog-copy">Choose your country and city. We’ll remember this choice in this browser and use it to prefill checkout.</p>
+            <form id="location-form">
+              <div class="form-field">
+                <label for="location-country">Country / region</label>
+                <select id="location-country" name="country" aria-describedby="location-dialog-copy location-message" required></select>
+              </div>
+              <div class="form-field">
+                <label for="location-city">City</label>
+                <select id="location-city" name="city" aria-describedby="location-dialog-copy location-message" required></select>
+              </div>
+              <p class="location-dialog-note">Location selection is a prototype preference only. It does not use GPS or calculate live delivery availability, currency, or pricing.</p>
+              <p class="location-message" id="location-message" role="status" aria-live="polite" aria-atomic="true"></p>
+              <button type="submit" class="btn btn-primary btn-block">Save delivery location</button>
+            </form>
+          </div>
+        </div>
+
         <!-- Mobile Menu Drawer -->
         <aside class="drawer drawer--left" id="mobile-drawer" aria-hidden="true" role="dialog" aria-label="Mobile Navigation">
           <div class="drawer-header">
@@ -396,13 +424,25 @@ window.DMZ_UI = (() => {
       toast(`Welcome back, ${email}`);
     });
 
-    document.getElementById('global-backdrop')?.addEventListener('click', () => closeAllOverlays());
+    document.getElementById('global-backdrop')?.addEventListener('click', () => {
+      if (document.getElementById('location-modal')?.classList.contains('is-open')) {
+        window.DMZ_LOCATION?.close();
+        return;
+      }
+      closeAllOverlays();
+    });
     document.querySelectorAll('[data-close-overlays]').forEach((btn) => {
       btn.addEventListener('click', () => closeAllOverlays());
     });
 
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') closeAllOverlays();
+      if (e.key === 'Escape') {
+        if (document.getElementById('location-modal')?.classList.contains('is-open')) {
+          window.DMZ_LOCATION?.close();
+          return;
+        }
+        closeAllOverlays();
+      }
     });
   }
 
@@ -1031,6 +1071,7 @@ window.DMZ_UI = (() => {
 
   function bootstrap() {
     injectChrome();
+    window.DMZ_LOCATION?.init();
     window.DMZ_CART.updateBadges(false);
     window.DMZ_WISHLIST.updateBadges();
     window.DMZ_SEARCH.init();

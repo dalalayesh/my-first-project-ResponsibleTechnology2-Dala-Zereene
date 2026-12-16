@@ -48,6 +48,35 @@
         </div>
       </article>
       <p class="policy-document-note">Replacing the PDF in the <code>policies</code> folder updates this page automatically.</p>
+
+      <section class="local-data-manager" id="local-data-manager" aria-labelledby="local-data-heading">
+        <span class="section-eyebrow">YOUR BROWSER DATA</span>
+        <h2 id="local-data-heading">Manage saved shopping data</h2>
+        <p class="local-data-intro">DMZ saves your bag, wishlist, recently viewed items and any applied promo code in this browser. Review the current counts or clear these DMZ shopping details from this browser at any time.</p>
+
+        <dl class="local-data-summary" aria-label="Locally saved DMZ shopping data">
+          <div><dt>Shopping bag</dt><dd data-local-data="cart">Loading…</dd></div>
+          <div><dt>Wishlist</dt><dd data-local-data="wishlist">Loading…</dd></div>
+          <div><dt>Recently viewed</dt><dd data-local-data="recently-viewed">Loading…</dd></div>
+          <div><dt>Promo code</dt><dd data-local-data="promo">Loading…</dd></div>
+          <div><dt>Delivery location</dt><dd data-local-data="location">Loading…</dd></div>
+        </dl>
+
+        <p class="local-data-scope">This only clears DMZ shopping data stored by this site in this browser. It does not clear browser history, downloaded files, or data held by other websites.</p>
+        <p class="local-data-message" id="local-data-message" role="status" aria-live="polite"></p>
+
+        <div class="local-data-actions">
+          <button type="button" class="btn btn-outline-dark" id="show-clear-local-data">Clear saved shopping data</button>
+        </div>
+
+        <div class="local-data-confirmation" id="confirm-clear-local-data" role="group" aria-label="Confirm data removal" hidden>
+          <p><strong>Clear your saved DMZ shopping data?</strong> Your bag, wishlist, recently viewed items and promo code will be removed from this browser.</p>
+          <div class="local-data-actions">
+            <button type="button" class="btn btn-outline-dark" id="cancel-clear-local-data">Keep my data</button>
+            <button type="button" class="btn btn-primary" id="confirm-clear-local-data-button">Confirm and clear</button>
+          </div>
+        </div>
+      </section>
     </div>
   </main>
 
@@ -58,6 +87,8 @@
   <script src="../js/wishlist.js"></script>
   <script src="../js/search.js"></script>
   <script src="../js/animations.js"></script>
+  <script src="../js/location.js"></script>
   <script src="../js/app.js"></script>
+  <script src="../js/privacy.js"></script>
 </body>
 </html>
